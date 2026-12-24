@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>Happy New Year 2027, Jami ✨</title>
+  <title>Happy New Year 2027, Jami</title>
   <meta name="description" content="A New Year 2027 greeting for Jami (Yacziri) from Ali in Tehran." />
 
   <!-- Google Fonts: Playfair Display, Plus Jakarta Sans & Vazirmatn (for crisp Persian rendering) -->
@@ -18,14 +18,12 @@
     :root {
       --bg-midnight: #0b0f19;
       --bg-card: rgba(17, 24, 39, 0.72);
-      --bg-card-elevated: rgba(24, 34, 56, 0.85);
       --border-subtle: rgba(255, 255, 255, 0.1);
       --border-gold: rgba(212, 175, 55, 0.35);
 
       --gold: #d4af37;
       --gold-light: #f3e5ab;
       --turquoise: #2dd4bf;
-      --turquoise-soft: rgba(45, 212, 191, 0.16);
 
       /* Nasir al-Mulk Stained-Glass Jewel Accents */
       --jewel-ruby: #e11d48;
@@ -100,7 +98,6 @@
       gap: 28px;
     }
 
-    /* Staggered entrance animation */
     .reveal {
       opacity: 0;
       transform: translateY(18px);
@@ -123,7 +120,6 @@
       padding-top: 6px;
     }
 
-    /* Stained-glass geometric halo / rosette inspired by Shiraz's Nasir al-Mulk */
     .stained-glass-crest {
       width: 118px;
       height: 118px;
@@ -181,7 +177,6 @@
       font-weight: 500;
     }
 
-    /* Trilingual Greeting Stack */
     .trilingual-box {
       width: 100%;
       display: flex;
@@ -232,7 +227,6 @@
       letter-spacing: 0.04em;
     }
 
-    /* Primary Interactive Button */
     .celebrate-btn {
       min-height: 48px;
       padding: 12px 26px;
@@ -250,9 +244,7 @@
       justify-content: center;
       gap: 10px;
       box-shadow: 0 8px 24px -6px rgba(212, 175, 55, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.18);
-      transition: transform 0.18s ease, box-shadow 0.25s ease, border-color 0.25s ease, background 0.25s ease;
-      position: relative;
-      overflow: hidden;
+      transition: transform 0.18s ease, box-shadow 0.25s ease, border-color 0.25s ease;
     }
 
     .celebrate-btn:hover {
@@ -285,7 +277,6 @@
       overflow: hidden;
     }
 
-    /* Stained-glass spectrum top accent bar */
     .stained-glass-bar {
       position: absolute;
       top: 0;
@@ -352,7 +343,7 @@
     }
 
     /* ==========================================================================
-       6. INTERACTIVE "2027 MINI PERSIAN DICTIONARY" (3D FLIP CARDS)
+       6. INTERACTIVE "2027 MINI PERSIAN DICTIONARY" (6 3D FLIP CARDS)
        ========================================================================== */
     .dictionary-section {
       display: flex;
@@ -392,10 +383,9 @@
       }
     }
 
-    /* 3D Flip Card Container */
     .flip-card {
       background: transparent;
-      height: 184px;
+      height: 188px;
       perspective: 1000px;
       cursor: pointer;
       user-select: none;
@@ -442,7 +432,6 @@
       border-color: rgba(212, 175, 55, 0.4);
     }
 
-    /* Front Face */
     .flip-front {
       background: linear-gradient(155deg, rgba(22, 31, 50, 0.85), rgba(13, 19, 33, 0.9));
       align-items: center;
@@ -469,7 +458,7 @@
 
     .word-persian {
       font-family: var(--font-persian);
-      font-size: 1.4rem;
+      font-size: 1.38rem;
       font-weight: 700;
       color: var(--gold-light);
       direction: rtl;
@@ -492,7 +481,6 @@
       letter-spacing: 0.03em;
     }
 
-    /* Back Face */
     .flip-back {
       background: linear-gradient(155deg, rgba(26, 38, 60, 0.95), rgba(15, 23, 42, 0.96));
       border-color: rgba(45, 212, 191, 0.35);
@@ -516,7 +504,6 @@
       color: var(--text-secondary);
     }
 
-    /* View Photo Button inside flipped Toti card */
     .view-photo-btn {
       margin-top: 4px;
       padding: 6px 11px;
@@ -590,7 +577,6 @@
       transform: translateY(-1px);
     }
 
-    /* Subtle floating whisper toast for Easter Eggs */
     .egg-whisper {
       min-height: 22px;
       font-size: 0.78rem;
@@ -617,7 +603,58 @@
     }
 
     /* ==========================================================================
-       8. DARK GLASSMORPHISM IMAGE LIGHTBOX MODAL
+       7B. PLAYFUL "2027 MYSTERIES STILL UNSOLVED" MINI-CARD
+       ========================================================================== */
+    .mysteries-card {
+      position: relative;
+      background: var(--bg-card);
+      border: 1px dashed rgba(212, 175, 55, 0.42);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 14px 32px -12px rgba(0, 0, 0, 0.55);
+      overflow: hidden;
+    }
+
+    .mysteries-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--turquoise), var(--gold), transparent);
+      opacity: 0.75;
+    }
+
+    .mysteries-title {
+      font-family: var(--font-serif);
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--gold-light);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .mysteries-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .mysteries-list li {
+      font-size: 0.85rem;
+      line-height: 1.5;
+      color: var(--text-secondary);
+      padding-left: 2px;
+    }
+
+    /* ==========================================================================
+       8. DARK GLASSMORPHISM IMAGE MODAL (LIGHTBOX)
        ========================================================================== */
     .lightbox-backdrop {
       position: fixed;
@@ -668,19 +705,25 @@
       gap: 12px;
     }
 
-    .lightbox-title {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 4px 12px;
-      border-radius: var(--radius-pill);
-      background: rgba(212, 175, 55, 0.12);
-      border: 1px solid rgba(212, 175, 55, 0.35);
-      color: var(--gold-light);
-      font-size: 0.74rem;
-      font-weight: 600;
-      letter-spacing: 0.06em;
+    .lightbox-title-group {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .lightbox-tag {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
+      color: var(--turquoise);
+    }
+
+    .lightbox-title {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--gold-light);
     }
 
     .lightbox-close {
@@ -725,7 +768,6 @@
       object-fit: contain;
     }
 
-    /* Graceful fallback if local image file isn't placed in the folder yet */
     .lightbox-fallback {
       display: none;
       flex-direction: column;
@@ -781,7 +823,6 @@
          1. HERO SECTION
          ====================================================================== -->
     <header class="hero reveal">
-      <!-- Nasir al-Mulk Inspired Stained-Glass Geometric Rosette SVG -->
       <div class="stained-glass-crest" aria-hidden="true">
         <svg viewBox="0 0 120 120" width="118" height="118" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
@@ -792,30 +833,20 @@
             </radialGradient>
           </defs>
           <circle cx="60" cy="60" r="56" fill="url(#haloGlow)" />
-          <!-- Outer delicate gold filigree ring -->
           <circle cx="60" cy="60" r="46" stroke="#d4af37" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="3 3" />
           <circle cx="60" cy="60" r="40" stroke="#2dd4bf" stroke-opacity="0.4" stroke-width="1" />
-
-          <!-- 8-Pointed Persian Girih Star / Stained-Glass Petals -->
           <g stroke-width="1.2">
-            <!-- Rotated Squares (Khatam / Girih geometry) -->
             <rect x="33" y="33" width="54" height="54" rx="4" stroke="#d4af37" stroke-opacity="0.75" fill="#e11d48" fill-opacity="0.12" />
             <rect x="33" y="33" width="54" height="54" rx="4" transform="rotate(45 60 60)" stroke="#2dd4bf" stroke-opacity="0.75" fill="#3b82f6" fill-opacity="0.12" />
-
-            <!-- Inner Stained-Glass Jewel Petals -->
             <polygon points="60,22 68,48 60,60 52,48" fill="#f59e0b" fill-opacity="0.35" stroke="#f3e5ab" stroke-width="0.8" />
             <polygon points="60,98 68,72 60,60 52,72" fill="#e11d48" fill-opacity="0.35" stroke="#f3e5ab" stroke-width="0.8" />
             <polygon points="22,60 48,52 60,60 48,68" fill="#2dd4bf" fill-opacity="0.35" stroke="#f3e5ab" stroke-width="0.8" />
             <polygon points="98,60 72,52 60,60 72,68" fill="#10b981" fill-opacity="0.35" stroke="#f3e5ab" stroke-width="0.8" />
-
-            <!-- Diagonal Jewel Accents -->
             <polygon points="34,34 52,44 60,60 44,52" fill="#3b82f6" fill-opacity="0.3" />
             <polygon points="86,34 76,52 60,60 68,44" fill="#f59e0b" fill-opacity="0.3" />
             <polygon points="86,86 68,76 60,60 76,68" fill="#2dd4bf" fill-opacity="0.3" />
             <polygon points="34,86 44,68 60,60 52,76" fill="#e11d48" fill-opacity="0.3" />
           </g>
-
-          <!-- Center Star Core -->
           <circle cx="60" cy="60" r="7" fill="#0b0f19" stroke="#d4af37" stroke-width="1.5" />
           <circle cx="60" cy="60" r="2.8" fill="#f3e5ab" />
         </svg>
@@ -830,7 +861,6 @@
       <h1 class="hero-title">Happy New Year 2027, Jami</h1>
       <p class="hero-aka">Also known as <span>Yacziri</span></p>
 
-      <!-- Trilingual Greeting Block -->
       <div class="trilingual-box" aria-label="Trilingual New Year Greetings">
         <p class="greeting-es">¡Feliz Año Nuevo 2027!</p>
         <div class="greeting-divider" aria-hidden="true"></div>
@@ -868,7 +898,7 @@
     </section>
 
     <!-- ======================================================================
-         3. INTERACTIVE "2027 MINI PERSIAN DICTIONARY" (TAP-TO-FLIP CARDS)
+         3. INTERACTIVE "2027 MINI PERSIAN DICTIONARY" (6 FLIP CARDS)
          ====================================================================== -->
     <section class="dictionary-section reveal" aria-labelledby="dict-heading">
       <div class="section-header">
@@ -882,7 +912,6 @@
           <div class="flip-card-inner">
             <div class="flip-face flip-front">
               <div class="word-icon-badge" style="color: #f59e0b;">
-                <!-- Minimal Carrot SVG -->
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M2.27 21.7s9.87-3.5 12.73-6.36a4.5 4.5 0 0 0-6.36-6.37C5.77 11.84 2.27 21.7 2.27 21.7z"/>
                   <path d="M15.42 15.42 18 18"/><path d="M19 15V9"/><path d="M15 5h6"/>
@@ -906,7 +935,6 @@
           <div class="flip-card-inner">
             <div class="flip-face flip-front">
               <div class="word-icon-badge" style="color: #2dd4bf;">
-                <!-- Sparkle / Chat Gratitude SVG -->
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
                   <path d="M12 7v6"/><path d="M9 10h6"/>
@@ -930,7 +958,6 @@
           <div class="flip-card-inner">
             <div class="flip-face flip-front">
               <div class="word-icon-badge" style="color: #10b981;">
-                <!-- Origami / Bird SVG -->
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20"/>
                   <path d="m20 7 2 .5-2 .5"/><path d="M10 18v3"/><path d="M14 17.75V21"/>
@@ -945,7 +972,7 @@
             <div class="flip-face flip-back">
               <span class="back-label" style="color: #34d399;">Toti • Parrot</span>
               <p class="back-text">Parrot — Still waiting to see your origami version!</p>
-              <button type="button" class="view-photo-btn" data-photo="origami" aria-label="View Origami Parrot photo">
+              <button type="button" class="view-photo-btn" onclick="event.stopPropagation(); openPhotoModal('origami', this);" aria-label="View Origami Parrot photo">
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
                   <circle cx="12" cy="13" r="3"/>
@@ -961,7 +988,6 @@
           <div class="flip-card-inner">
             <div class="flip-face flip-front">
               <div class="word-icon-badge" style="color: #fb7185;">
-                <!-- Friendly Wave / Sun SVG -->
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/>
                   <path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/>
@@ -981,15 +1007,73 @@
             </div>
           </div>
         </div>
+
+        <!-- Card 5: Toot Farangi -->
+        <div class="flip-card" role="button" tabindex="0" aria-label="Toot Farangi. Tap to flip for meaning." data-accent="#f43f5e">
+          <div class="flip-card-inner">
+            <div class="flip-face flip-front">
+              <div class="word-icon-badge" style="color: #f43f5e;" aria-hidden="true">
+                <span style="font-size: 1.15rem; line-height: 1;">🍓</span>
+              </div>
+              <div class="word-main">
+                <span class="word-persian" lang="fa">توت‌فرنگی</span>
+                <span class="word-finglish">Toot Farangi</span>
+              </div>
+              <span class="tap-hint">Tap to reveal ↻</span>
+            </div>
+            <div class="flip-face flip-back">
+              <span class="back-label" style="color: #fb7185;">Toot Farangi • Strawberry 🍓</span>
+              <p class="back-text">Strawberry 🍓 — Your official Persian nickname!</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6: Tavoos -->
+        <div class="flip-card" role="button" tabindex="0" aria-label="Tavoos. Tap to flip for meaning." data-accent="#2dd4bf">
+          <div class="flip-card-inner">
+            <div class="flip-face flip-front">
+              <div class="word-icon-badge" style="color: #2dd4bf;" aria-hidden="true">
+                <span style="font-size: 1.15rem; line-height: 1;">🦚</span>
+              </div>
+              <div class="word-main">
+                <span class="word-persian" lang="fa">طاووس</span>
+                <span class="word-finglish">Tavoos</span>
+              </div>
+              <span class="tap-hint">Tap to reveal ↻</span>
+            </div>
+            <div class="flip-face flip-back">
+              <span class="back-label" style="color: #2dd4bf;">Tavoos • Peacock 🦚</span>
+              <p class="back-text">Peacock 🦚 — Random restaurant peacocks (even a white one!)</p>
+              <button type="button" class="view-photo-btn" onclick="event.stopPropagation(); openPhotoModal('peacock', this);" aria-label="View Restaurant Peacocks photo">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                  <circle cx="12" cy="13" r="3"/>
+                </svg>
+                <span>View Photo</span>
+              </button>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
+
+    <!-- ======================================================================
+         3B. PLAYFUL "2027 MYSTERIES STILL UNSOLVED" MINI-CARD
+         ====================================================================== -->
+    <aside class="mysteries-card reveal" aria-label="2027 Mysteries Still Unsolved">
+      <h3 class="mysteries-title">2027 Mysteries Still Unsolved 👀</h3>
+      <ul class="mysteries-list">
+        <li>🧶 The handmade plushie I suggested you make... still waiting to see it!</li>
+        <li>🎨 And what happened to that painting? Why haven't you told me how it turned out yet?! 😂</li>
+      </ul>
+    </aside>
 
     <!-- ======================================================================
          4. SUBTLE PERSONAL TOUCHES (EASTER EGGS) & FOOTER
          ====================================================================== -->
     <footer class="footer-section reveal">
       <div class="easter-egg-row" aria-label="Little personal touches">
-        <!-- Paintbrush / Art Hobby Pill -->
+        <!-- Palette Tooltip Pill -->
         <button type="button" class="egg-pill" data-whisper="Here’s to fresh canvases & golden-hour walks in 2027 🎨">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M18.37 2.63 14 7l-1.59-1.59a2 2 0 0 0-2.82 0L8 7l9 9 1.59-1.59a2 2 0 0 0 0-2.82L17 10l4.37-4.37a2.12 2.12 0 1 0-3-3Z"/>
@@ -998,8 +1082,8 @@
           <span>Palette</span>
         </button>
 
-        <!-- Origami Fold Pill (Opens Origami Parrot Modal) -->
-        <button type="button" class="egg-pill" data-photo="origami">
+        <!-- Origami Fold Pill -->
+        <button type="button" class="egg-pill" onclick="openPhotoModal('origami', this)">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <polygon points="12 2 2 7 12 12 22 7 12 2"/>
             <polyline points="2 17 12 22 22 17"/>
@@ -1008,17 +1092,17 @@
           <span>Origami</span>
         </button>
 
-        <!-- Easter Egg 1: Yellow Patrick Star -->
-        <button type="button" class="egg-pill" data-photo="patrick">
+        <!-- Yellow Patrick Pill -->
+        <button type="button" class="egg-pill" onclick="openPhotoModal('patrick', this)">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="#facc15" stroke="#eab308" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
           </svg>
           <span>Yellow Patrick</span>
         </button>
 
-        <!-- Easter Egg 2: Little Felt Frog (Opens Felt Frog Modal) -->
-        <button type="button" class="egg-pill" data-photo="frog">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <!-- Little Felt Frog Pill -->
+        <button type="button" class="egg-pill" onclick="openPhotoModal('frog', this)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="8" cy="7" r="2.5"/><circle cx="16" cy="7" r="2.5"/>
             <path d="M5 13a7 5 0 0 0 14 0c0-2.5-3-4-7-4s-7 1.5-7 4Z"/>
             <path d="M9 14c1.5 1 4.5 1 6 0"/>
@@ -1026,17 +1110,22 @@
           <span>Little Felt Frog</span>
         </button>
 
-        <!-- Easter Egg 3: Winter Walk (Opens Holiday Tree Modal) -->
-        <button type="button" class="egg-pill" data-photo="winter">
+        <!-- Winter Walk Pill -->
+        <button type="button" class="egg-pill" onclick="openPhotoModal('christmas', this)">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="m12 3-5 7h3l-4 6h12l-4-6h3Z"/>
             <path d="M12 16v5"/>
           </svg>
           <span>Winter Walk</span>
         </button>
+
+        <!-- Peacocks Pill -->
+        <button type="button" class="egg-pill" onclick="openPhotoModal('peacock', this)">
+          <span aria-hidden="true" style="font-size: 0.9rem; line-height: 1;">🦚</span>
+          <span>Peacocks</span>
+        </button>
       </div>
 
-      <!-- Subtle whisper output when tooltip pills are tapped -->
       <p id="egg-whisper" class="egg-whisper" role="status" aria-live="polite"></p>
 
       <p class="signature">
@@ -1053,7 +1142,10 @@
     <div class="lightbox-modal">
       <div class="stained-glass-bar" aria-hidden="true"></div>
       <div class="lightbox-header">
-        <span id="lightbox-title" class="lightbox-title">Memory</span>
+        <div class="lightbox-title-group">
+          <span id="lightbox-tag" class="lightbox-tag">Memory</span>
+          <span id="lightbox-title" class="lightbox-title">Photo</span>
+        </div>
         <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close photo modal">&times;</button>
       </div>
 
@@ -1061,7 +1153,7 @@
         <img id="lightbox-img" class="lightbox-img" src="" alt="" />
         <div class="lightbox-fallback">
           <span id="lightbox-fallback-file" class="lightbox-fallback-file">photo.jpg</span>
-          <p class="lightbox-fallback-note">Place this image file in the same folder as index.html (or swap its src with a Base64 data URI) to display it here.</p>
+          <p class="lightbox-fallback-note">This photo will appear once the matching local file is placed in the same folder as index.html.</p>
         </div>
       </div>
 
@@ -1072,12 +1164,20 @@
   <script>
     /**
      * ==========================================================================
-     * NEW YEAR 2027 INTERACTIVE ENGINE
-     * - 60fps ambient floating gold & turquoise stardust
-     * - Classy Nasir al-Mulk stained-glass jewel firework bursts on tap/click
-     * - Smooth scroll/entrance reveal, 3D flip card touch handling & Easter eggs
+     * PHOTO LIGHTBOX DATA
      * ==========================================================================
      */
+    const PHOTO_MEMORIES = {
+      origami: { src: 'origami.jpg', tag: 'Paper Craft', title: 'Origami Toti (طوطی)', caption: 'Still waiting to see your origami parrot version!', color: '#2dd4bf' },
+      frog: { src: 'frog.jpg', tag: 'Handmade', title: 'Little Felt Frog', caption: 'Honestly a masterpiece with those blush cheeks and button.', color: '#4ade80' },
+      christmas: { src: 'christmas.jpg', tag: 'Evening Walk', title: 'Winter Walk', caption: 'Downtown lights and a giant holiday tree.', color: '#f43f5e' },
+      patrick: { src: 'patrick.jpg', tag: 'Handmade Charm', title: 'Yellow Patrick Star', caption: 'Technically a bright yellow star—definitely not Patrick Star. Probably.', color: '#d4af37' },
+      peacock: { src: 'peacock.jpg', tag: 'Random Encounter', title: 'Restaurant Peacocks 🦚', caption: 'Random restaurant peacocks—including a rare white one!', color: '#2dd4bf' }
+    };
+
+    let triggerFireworkBurst = () => {};
+    let openPhotoModal = () => {};
+
     (function () {
       'use strict';
 
@@ -1111,15 +1211,14 @@
       let width = (canvas.width = window.innerWidth);
       let height = (canvas.height = window.innerHeight);
 
-      // Gold, Turquoise & Nasir al-Mulk Stained-Glass Jewel Palette
       const JEWEL_COLORS = [
-        '#d4af37', // Warm Gold
-        '#f3e5ab', // Champagne Gold
-        '#2dd4bf', // Soft Turquoise
-        '#e11d48', // Ruby Stained Glass
-        '#f59e0b', // Amber Stained Glass
-        '#10b981', // Emerald Stained Glass
-        '#3b82f6'  // Sapphire Stained Glass
+        '#d4af37',
+        '#f3e5ab',
+        '#2dd4bf',
+        '#e11d48',
+        '#f59e0b',
+        '#10b981',
+        '#3b82f6'
       ];
 
       const ambientMotes = [];
@@ -1132,7 +1231,6 @@
       }
       window.addEventListener('resize', resizeCanvas, { passive: true });
 
-      // Ambient drifting golden/turquoise motes
       class AmbientMote {
         constructor() {
           this.reset(true);
@@ -1168,7 +1266,6 @@
         }
       }
 
-      // Elegant Firework Spark Particle
       class FireworkSpark {
         constructor(x, y, color, speed, angle, size) {
           this.x = x;
@@ -1220,10 +1317,7 @@
         ambientMotes.push(new AmbientMote());
       }
 
-      /**
-       * Launches a refined, jewel-toned firework burst at (x, y)
-       */
-      function triggerFireworkBurst(x, y, count = 42, primaryTint = null) {
+      triggerFireworkBurst = function (x, y, count = 42, primaryTint = null) {
         const baseColor = primaryTint || JEWEL_COLORS[Math.floor(Math.random() * JEWEL_COLORS.length)];
         const secondaryColor = Math.random() > 0.5 ? '#d4af37' : '#2dd4bf';
 
@@ -1239,20 +1333,17 @@
           const size = Math.random() * 1.8 + 1.1;
           fireworkSparks.push(new FireworkSpark(x, y, color, speed, angle, size));
         }
-      }
+      };
 
-      // Main 60fps animation loop
       let lastAutoFirework = 0;
       function animate(timestamp) {
         ctx.clearRect(0, 0, width, height);
 
-        // Update & draw ambient motes
         for (let i = 0; i < ambientMotes.length; i++) {
           ambientMotes[i].update();
           ambientMotes[i].draw();
         }
 
-        // Occasional gentle background firework every ~4.8s
         if (timestamp - lastAutoFirework > 4800 && document.visibilityState === 'visible') {
           lastAutoFirework = timestamp;
           const rx = width * (0.2 + Math.random() * 0.6);
@@ -1260,7 +1351,6 @@
           triggerFireworkBurst(rx, ry, 28);
         }
 
-        // Update & draw firework sparks
         for (let i = fireworkSparks.length - 1; i >= 0; i--) {
           const spark = fireworkSparks[i];
           spark.update();
@@ -1273,7 +1363,6 @@
         requestAnimationFrame(animate);
       }
 
-      // Initial welcoming sparkle shortly after load
       setTimeout(() => {
         triggerFireworkBurst(width * 0.5, height * 0.22, 36, '#d4af37');
       }, 450);
@@ -1290,7 +1379,6 @@
         const originX = rect.left + rect.width / 2;
         const originY = rect.top + rect.height / 2;
 
-        // Multi-stage celebratory salute
         triggerFireworkBurst(originX, originY - 30, 48, '#d4af37');
         setTimeout(() => {
           triggerFireworkBurst(width * 0.28, height * 0.24, 34, '#2dd4bf');
@@ -1300,7 +1388,6 @@
         }, 340);
       });
 
-      // Tapping anywhere in the background triggers a firework at tap coordinates
       document.addEventListener('click', (e) => {
         if (e.target.closest('button, .flip-card, .message-card, .lightbox-modal')) return;
         triggerFireworkBurst(e.clientX, e.clientY, 34);
@@ -1333,39 +1420,12 @@
       });
 
       /* ----------------------------------------------------------------------
-         5. PHOTO LIGHTBOX DATA & MODAL CONTROLLER
-            Swap `src` values below with Base64 data URIs anytime if desired.
+         5. PHOTO LIGHTBOX MODAL CONTROLLER
          ---------------------------------------------------------------------- */
-      const PHOTO_MEMORIES = {
-        origami: {
-          src: 'origami.jpg',
-          title: 'Toti — Origami Parrot',
-          caption: 'Paper-engineered in Tehran. Still waiting to see your version!',
-          accent: '#2dd4bf'
-        },
-        frog: {
-          src: 'frog.jpg',
-          title: 'Little Felt Frog',
-          caption: 'Distinguished gentleman with a button tie and zero thoughts.',
-          accent: '#10b981'
-        },
-        winter: {
-          src: 'christmas.jpg',
-          title: 'Winter Walk',
-          caption: 'Holiday lights and crisp evening air—the best way to end 2026.',
-          accent: '#38bdf8'
-        },
-        patrick: {
-          src: 'patrick.jpg',
-          title: 'Yellow Patrick',
-          caption: "A suspiciously yellow Patrick Star—definitely a collector's edition.",
-          accent: '#facc15'
-        }
-      };
-
       const lightbox = document.getElementById('photo-lightbox');
       const lightboxMedia = document.getElementById('lightbox-media');
       const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxTag = document.getElementById('lightbox-tag');
       const lightboxTitle = document.getElementById('lightbox-title');
       const lightboxCaption = document.getElementById('lightbox-caption');
       const lightboxFallbackFile = document.getElementById('lightbox-fallback-file');
@@ -1380,15 +1440,17 @@
         lightboxMedia.classList.add('missing');
       });
 
-      function openPhotoModal(photoKey, triggerEl) {
+      openPhotoModal = function (photoKey, triggerEl) {
         const entry = PHOTO_MEMORIES[photoKey];
         if (!entry) return false;
 
         lastTriggerEl = triggerEl || document.activeElement;
         lightboxMedia.classList.remove('missing');
+        lightboxTag.textContent = entry.tag;
+        lightboxTag.style.color = entry.color || '#2dd4bf';
         lightboxTitle.textContent = entry.title;
         lightboxCaption.textContent = entry.caption;
-        lightboxFallbackFile.textContent = entry.src.startsWith('data:') ? 'embedded-photo' : entry.src;
+        lightboxFallbackFile.textContent = entry.src;
         lightboxImg.alt = entry.title;
         lightboxImg.src = entry.src;
 
@@ -1397,10 +1459,10 @@
           lightbox.classList.add('open');
         });
 
-        triggerFireworkBurst(width * 0.5, height * 0.24, 28, entry.accent || '#d4af37');
+        triggerFireworkBurst(width * 0.5, height * 0.24, 28, entry.color || '#d4af37');
         lightboxClose.focus();
         return true;
-      }
+      };
 
       function closePhotoModal() {
         lightbox.classList.remove('open');
@@ -1434,43 +1496,23 @@
         }
       });
 
-      // Wire "View Photo" button on the back of the Toti card
-      document.querySelectorAll('.view-photo-btn').forEach((btn) => {
-        btn.addEventListener('click', (e) => {
-          e.stopPropagation();
-          const key = btn.getAttribute('data-photo');
-          openPhotoModal(key, btn);
-        });
-      });
-
       /* ----------------------------------------------------------------------
-         6. SUBTLE PERSONAL TOUCHES (EASTER EGG PILLS)
+         6. SUBTLE PERSONAL TOUCHES (WHISPER TOOLTIP PILL)
          ---------------------------------------------------------------------- */
-      const eggPills = document.querySelectorAll('.egg-pill');
       const eggWhisper = document.getElementById('egg-whisper');
       let whisperTimer = null;
 
-      eggPills.forEach((pill) => {
+      document.querySelectorAll('.egg-pill[data-whisper]').forEach((pill) => {
         pill.addEventListener('click', (e) => {
           e.stopPropagation();
-
-          // Open photo modal if this pill has a photo configured in PHOTO_MEMORIES
-          const photoKey = pill.getAttribute('data-photo');
-          if (photoKey && PHOTO_MEMORIES[photoKey]) {
-            openPhotoModal(photoKey, pill);
-            return;
-          }
-
-          eggPills.forEach((p) => p.classList.remove('active'));
+          document.querySelectorAll('.egg-pill').forEach((p) => p.classList.remove('active'));
           pill.classList.add('active');
 
-          const message = pill.getAttribute('data-whisper') || '';
-          eggWhisper.textContent = message;
+          eggWhisper.textContent = pill.getAttribute('data-whisper') || '';
           eggWhisper.classList.add('visible');
 
-          // Small celebratory sparkle above the tapped pill
           const rect = pill.getBoundingClientRect();
-          triggerFireworkBurst(rect.left + rect.width / 2, rect.top - 10, 16, '#facc15');
+          triggerFireworkBurst(rect.left + rect.width / 2, rect.top - 10, 16, '#2dd4bf');
 
           clearTimeout(whisperTimer);
           whisperTimer = setTimeout(() => {
